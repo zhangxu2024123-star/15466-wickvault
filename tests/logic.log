@@ -1,0 +1,39 @@
+{"seeds":131,"rooms":2978}
+PASS same seed reproduces all rooms, enemies and cards
+PASS different seeds vary board, graph, draws and monsters
+PASS six layers with five caches and one final king
+PASS every node reachable from foyer, forward exits to nonoptional path
+PASS all spawns, rocks, fire and gates unique and in bounds
+PASS all safe ground connected, each door reachable without touching fire
+PASS room size, enemy scaling and hazard count obey formulas
+PASS cache is three distinct draws, all eight relics occur
+PASS title left and right wrap unsigned seed
+PASS idle animation never advances the enemy turn
+PASS solid walls and map boundaries cost zero actions
+PASS held wait repeats after 17 ticks, then every nine
+PASS melee stays in place, chase hits for two then rests
+PASS hunter walks shortest route around rock
+PASS eye lock deals three after one action; moving evades
+PASS ram stops before hero, deals four, blocked line cannot prime
+PASS empty flare fails without spending a turn
+PASS flare strikes multiple targets, elite drop and clear reward once
+PASS flare interval five actions, early recast refused
+PASS fire subtracts two only upon entry, ward absorbs before HP
+PASS potion full HP, insufficient funds, exact cost, once per room
+PASS locked gate refuses entry, spring heals on clear
+PASS well refuses five gold, accepts six and restores eight
+PASS third card refuses seven, exact eight pays once and advances
+PASS both free slots work, only one card per floor, +3 HP
+PASS stacking melee, flare, radius and minimum interval
+PASS heart raises max HP, heals five then intermission three
+PASS bell heals on kill, bottle increases potion, wax restores on entering
+PASS king telegraphs, strikes for five; at half HP deals six without recovery
+PASS last king hit wins before surviving adds act, exact score
+PASS zero HP freezes loss until reset
+{"automatic":true,"end":{"phase":"win","seed":15466,"floor":6,"room":23,"turn":296,"hp":24,"max":24,"score":3280,"coins":53,"kills":42,"pos":63,"cd":2,"ward":3,"foes":0,"bag":[7,5,0,0,1],"shot":"win"},"rooms":[0,3,4,5,6,9,10,12,13,14,16,17,18,19,22,23],"first":["Enter","ArrowRight","ArrowRight","ArrowUp","ArrowRight","Space","ArrowUp","ArrowRight","ArrowRight","ArrowRight","Space","ArrowDown","ArrowRight","ArrowRight","ArrowRight","ArrowDown","ArrowDown","ArrowRight","ArrowDown","ArrowRight"]}
+PASS input-only run clears six floors, observes hazards, cards and boss
+PASS no carried inventory, HP or progression on either restart; seed retained
+PASS no-input wait strategy loses, tactical route wins on same eight seeds
+{"passed":34,"total":34}
+
+exit_code=0

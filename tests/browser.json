@@ -1,0 +1,321 @@
+{
+  "checks": [
+    {
+      "test": "Main scene opens at title",
+      "ok": true
+    },
+    {
+      "test": "WebGL canvas native 1280x720",
+      "ok": true
+    },
+    {
+      "test": "Live Enter received in Cocos update",
+      "ok": true
+    },
+    {
+      "test": "Wait consumes one turn",
+      "ok": true
+    },
+    {
+      "test": "No defense / unsafe movement loses",
+      "ok": true
+    },
+    {
+      "test": "Keyboard R resets defeat",
+      "ok": true
+    },
+    {
+      "test": "Keyboard replay has sustained interaction",
+      "ok": true
+    },
+    {
+      "test": "Automatic input route wins",
+      "ok": true
+    },
+    {
+      "test": "Scoring is positive",
+      "ok": true
+    },
+    {
+      "test": "Six floors and boss",
+      "ok": true
+    },
+    {
+      "test": "Keyboard R resets victory",
+      "ok": true
+    },
+    {
+      "test": "Distinct nonempty screenshot set",
+      "ok": true
+    },
+    {
+      "test": "No browser errors",
+      "ok": true
+    }
+  ],
+  "screens": [
+    {
+      "file": "01_title.png",
+      "state": {
+        "phase": "title",
+        "seed": 15466,
+        "floor": 1,
+        "room": 0,
+        "turn": 0,
+        "hp": 24,
+        "max": 24,
+        "score": 0,
+        "coins": 0,
+        "kills": 0,
+        "pos": 34,
+        "cd": 0,
+        "ward": 0,
+        "foes": 0,
+        "boss": null,
+        "bag": [],
+        "shot": "title",
+        "renderCount": 1,
+        "stepCount": 0
+      },
+      "sha256": "c74f7f9fa96ca187a26fb78c81aa65c8a47780e9583c20585fe574397a0e1551"
+    },
+    {
+      "file": "02_lose.png",
+      "state": {
+        "phase": "lose",
+        "seed": 15466,
+        "floor": 1,
+        "room": 0,
+        "turn": 17,
+        "hp": 0,
+        "max": 24,
+        "score": 0,
+        "coins": 0,
+        "kills": 0,
+        "pos": 34,
+        "cd": 0,
+        "ward": 0,
+        "foes": 3,
+        "boss": null,
+        "bag": [],
+        "shot": "lose",
+        "renderCount": 20,
+        "stepCount": 19
+      },
+      "sha256": "a9e833a453a10cbeaf60cd43ce03347546d25653874bb1917bad6b5dd7141a0d"
+    },
+    {
+      "file": "03_explore.png",
+      "state": {
+        "phase": "play",
+        "seed": 15466,
+        "floor": 1,
+        "room": 0,
+        "turn": 0,
+        "hp": 24,
+        "max": 24,
+        "score": 0,
+        "coins": 0,
+        "kills": 0,
+        "pos": 34,
+        "cd": 0,
+        "ward": 0,
+        "foes": 3,
+        "boss": null,
+        "bag": [],
+        "shot": "explore",
+        "renderCount": 23,
+        "stepCount": 22
+      },
+      "sha256": "1654ae2cc0b5b9c194eb656cbf7e20a1027c96270d5d2f72296502a21df74720"
+    },
+    {
+      "file": "04_danger.png",
+      "state": {
+        "phase": "play",
+        "seed": 15466,
+        "floor": 1,
+        "room": 0,
+        "turn": 2,
+        "hp": 24,
+        "max": 24,
+        "score": 0,
+        "coins": 0,
+        "kills": 0,
+        "pos": 36,
+        "cd": 0,
+        "ward": 0,
+        "foes": 3,
+        "boss": null,
+        "bag": [],
+        "shot": "danger",
+        "renderCount": 24,
+        "stepCount": 43
+      },
+      "sha256": "32c26cff0fc752bf98e7f34bf902b64bf56ef4b79bc8d0fa2ee225a90c92b530"
+    },
+    {
+      "file": "05_flare.png",
+      "state": {
+        "phase": "play",
+        "seed": 15466,
+        "floor": 1,
+        "room": 0,
+        "turn": 5,
+        "hp": 24,
+        "max": 24,
+        "score": 25,
+        "coins": 1,
+        "kills": 1,
+        "pos": 26,
+        "cd": 4,
+        "ward": 0,
+        "foes": 2,
+        "boss": null,
+        "bag": [],
+        "shot": "flare",
+        "renderCount": 25,
+        "stepCount": 58
+      },
+      "sha256": "13420e8b84faf54d0aa9f51b96c4d8c768d8d5766b374ad932158539a2bd8230"
+    },
+    {
+      "file": "06_fork.png",
+      "state": {
+        "phase": "play",
+        "seed": 15466,
+        "floor": 1,
+        "room": 0,
+        "turn": 11,
+        "hp": 24,
+        "max": 24,
+        "score": 135,
+        "coins": 3,
+        "kills": 3,
+        "pos": 28,
+        "cd": 3,
+        "ward": 0,
+        "foes": 0,
+        "boss": null,
+        "bag": [],
+        "shot": "fork",
+        "renderCount": 26,
+        "stepCount": 88
+      },
+      "sha256": "2a1f3f0cd4661d946c7059fade3177b1414231c0e3d0ec57b23dd25b5170bc7e"
+    },
+    {
+      "file": "07_elite.png",
+      "state": {
+        "phase": "play",
+        "seed": 15466,
+        "floor": 1,
+        "room": 3,
+        "turn": 18,
+        "hp": 24,
+        "max": 24,
+        "score": 135,
+        "coins": 3,
+        "kills": 3,
+        "pos": 34,
+        "cd": 0,
+        "ward": 0,
+        "foes": 4,
+        "boss": null,
+        "bag": [],
+        "shot": "elite",
+        "renderCount": 27,
+        "stepCount": 123
+      },
+      "sha256": "43347f50993150d66add9ab2a7cefd7db89e64718e10ef9c8f1cb7c33cfa24aa"
+    },
+    {
+      "file": "08_cache.png",
+      "state": {
+        "phase": "cache",
+        "seed": 15466,
+        "floor": 1,
+        "room": 4,
+        "turn": 43,
+        "hp": 24,
+        "max": 24,
+        "score": 295,
+        "coins": 12,
+        "kills": 7,
+        "pos": 34,
+        "cd": 0,
+        "ward": 0,
+        "foes": 0,
+        "boss": null,
+        "bag": [],
+        "shot": "cache",
+        "renderCount": 31,
+        "stepCount": 259
+      },
+      "sha256": "c6c627c857911417ee5e92c1fb5f5bc6a845d471db7b014225c0a34b43589758"
+    },
+    {
+      "file": "09_boss.png",
+      "state": {
+        "phase": "play",
+        "seed": 15466,
+        "floor": 6,
+        "room": 23,
+        "turn": 266,
+        "hp": 24,
+        "max": 24,
+        "score": 2075,
+        "coins": 45,
+        "kills": 39,
+        "pos": 48,
+        "cd": 0,
+        "ward": 3,
+        "foes": 3,
+        "boss": 46,
+        "bag": [
+          7,
+          5,
+          0,
+          0,
+          1
+        ],
+        "shot": "boss",
+        "renderCount": 60,
+        "stepCount": 1588
+      },
+      "sha256": "7768b6d8b249e1b5e0dcb68602794da88b29b2face50aea1d4cd7634b35e9594"
+    },
+    {
+      "file": "10_win.png",
+      "state": {
+        "phase": "win",
+        "seed": 15466,
+        "floor": 6,
+        "room": 23,
+        "turn": 296,
+        "hp": 24,
+        "max": 24,
+        "score": 3280,
+        "coins": 53,
+        "kills": 42,
+        "pos": 63,
+        "cd": 2,
+        "ward": 3,
+        "foes": 0,
+        "boss": null,
+        "bag": [
+          7,
+          5,
+          0,
+          0,
+          1
+        ],
+        "shot": "win",
+        "renderCount": 64,
+        "stepCount": 1738
+      },
+      "sha256": "347c123b981d908fa4b5f113d72f2399a6530895d90278a85e506a75db61b159"
+    }
+  ],
+  "errors": []
+}

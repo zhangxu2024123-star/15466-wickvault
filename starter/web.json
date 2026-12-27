@@ -1,0 +1,24 @@
+{
+  "platform": "web-desktop",
+  "name": "G15466starter",
+  "buildPath": "project://build",
+  "outputName": "web-desktop",
+  "scenes": [
+    {
+      "url": "db://assets/Main.scene",
+      "uuid": "a1cfb4fb-a256-5d30-9c08-701890cfd401"
+    }
+  ],
+  "startScene": "a1cfb4fb-a256-5d30-9c08-701890cfd401",
+  "debug": false,
+  "sourceMaps": false,
+  "md5Cache": false,
+  "packages": {
+    "web-desktop": {
+      "resolution": {
+        "width": 1280,
+        "height": 720
+      }
+    }
+  }
+}

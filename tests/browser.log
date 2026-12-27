@@ -1,0 +1,31 @@
+Edge 159.0.4402.78
+timeEnd LoadScene db://assets/Main.scene: 6.02392578125 ms
+PASS Main scene opens at title
+PASS WebGL canvas native 1280x720
+GPU ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Ti SUPER (0x00002705) Direct3D11 vs_5_0 ps_5_0, D3D11)
+01_title.png {"phase": "title", "seed": 15466, "floor": 1, "room": 0, "turn": 0, "hp": 24, "max": 24, "score": 0, "coins": 0, "kills": 0, "pos": 34, "cd": 0, "ward": 0, "foes": 0, "boss": null, "bag": [], "shot": "title", "renderCount": 1, "stepCount": 0}
+PASS Live Enter received in Cocos update
+PASS Wait consumes one turn
+Unsafe route {'phase': 'lose', 'seed': 15466, 'floor': 1, 'room': 0, 'turn': 17, 'hp': 0, 'max': 24, 'score': 0, 'coins': 0, 'kills': 0, 'pos': 34, 'cd': 0, 'ward': 0, 'foes': 3, 'boss': None, 'bag': [], 'shot': 'lose', 'renderCount': 20, 'stepCount': 19}
+PASS No defense / unsafe movement loses
+02_lose.png {"phase": "lose", "seed": 15466, "floor": 1, "room": 0, "turn": 17, "hp": 0, "max": 24, "score": 0, "coins": 0, "kills": 0, "pos": 34, "cd": 0, "ward": 0, "foes": 3, "boss": null, "bag": [], "shot": "lose", "renderCount": 20, "stepCount": 19}
+PASS Keyboard R resets defeat
+03_explore.png {"phase": "play", "seed": 15466, "floor": 1, "room": 0, "turn": 0, "hp": 24, "max": 24, "score": 0, "coins": 0, "kills": 0, "pos": 34, "cd": 0, "ward": 0, "foes": 3, "boss": null, "bag": [], "shot": "explore", "renderCount": 23, "stepCount": 22}
+04_danger.png {"phase": "play", "seed": 15466, "floor": 1, "room": 0, "turn": 2, "hp": 24, "max": 24, "score": 0, "coins": 0, "kills": 0, "pos": 36, "cd": 0, "ward": 0, "foes": 3, "boss": null, "bag": [], "shot": "danger", "renderCount": 24, "stepCount": 43}
+05_flare.png {"phase": "play", "seed": 15466, "floor": 1, "room": 0, "turn": 5, "hp": 24, "max": 24, "score": 25, "coins": 1, "kills": 1, "pos": 26, "cd": 4, "ward": 0, "foes": 2, "boss": null, "bag": [], "shot": "flare", "renderCount": 25, "stepCount": 58}
+06_fork.png {"phase": "play", "seed": 15466, "floor": 1, "room": 0, "turn": 11, "hp": 24, "max": 24, "score": 135, "coins": 3, "kills": 3, "pos": 28, "cd": 3, "ward": 0, "foes": 0, "boss": null, "bag": [], "shot": "fork", "renderCount": 26, "stepCount": 88}
+07_elite.png {"phase": "play", "seed": 15466, "floor": 1, "room": 3, "turn": 18, "hp": 24, "max": 24, "score": 135, "coins": 3, "kills": 3, "pos": 34, "cd": 0, "ward": 0, "foes": 4, "boss": null, "bag": [], "shot": "elite", "renderCount": 27, "stepCount": 123}
+08_cache.png {"phase": "cache", "seed": 15466, "floor": 1, "room": 4, "turn": 43, "hp": 24, "max": 24, "score": 295, "coins": 12, "kills": 7, "pos": 34, "cd": 0, "ward": 0, "foes": 0, "boss": null, "bag": [], "shot": "cache", "renderCount": 31, "stepCount": 259}
+09_boss.png {"phase": "play", "seed": 15466, "floor": 6, "room": 23, "turn": 266, "hp": 24, "max": 24, "score": 2075, "coins": 45, "kills": 39, "pos": 48, "cd": 0, "ward": 3, "foes": 3, "boss": 46, "bag": [7, 5, 0, 0, 1], "shot": "boss", "renderCount": 60, "stepCount": 1588}
+10_win.png {"phase": "win", "seed": 15466, "floor": 6, "room": 23, "turn": 296, "hp": 24, "max": 24, "score": 3280, "coins": 53, "kills": 42, "pos": 63, "cd": 2, "ward": 3, "foes": 0, "boss": null, "bag": [7, 5, 0, 0, 1], "shot": "win", "renderCount": 64, "stepCount": 1738}
+Playwright key transitions 603 batches 603
+PASS Keyboard replay has sustained interaction
+PASS Automatic input route wins
+PASS Scoring is positive
+PASS Six floors and boss
+PASS Keyboard R resets victory
+PASS Distinct nonempty screenshot set
+PASS No browser errors
+{"passed": 13, "total": 13}
+
+exit_code=0
